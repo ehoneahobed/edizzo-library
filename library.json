@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-30ee6a530110ad67",
+   "kind": "photo",
+   "title": "Teachers planning together",
+   "tags": [
+    "classroom",
+    "teachers",
+    "meeting",
+    "planning",
+    "staff room",
+    "colleagues",
+    "coffee",
+    "teamwork"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 944970,
+   "sha256": "30ee6a530110ad671ac1e072702d01945e6bc535b330c47d74b1039af78afd2c",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:00+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-30ee6a530110ad67.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-30ee6a530110ad67-small.jpg"
+  },
+  {
    "id": "pic-d2d93eaba69a29da",
    "kind": "photo",
    "title": "Two girls building a robot",
