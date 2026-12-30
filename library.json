@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-fe7eeec880ec9887",
+   "kind": "clip",
+   "title": "Slow blue waves",
+   "tags": [
+    "background",
+    "loop",
+    "moving",
+    "waves",
+    "blue",
+    "calm",
+    "sea",
+    "business"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "duration": 8.0,
+   "size": 2872176,
+   "sha256": "fe7eeec880ec9887ee5e267923f3e4e49e25b31d17a8a3d8251bb9c8dc757eb6",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:48+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fe7eeec880ec9887.mp4",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fe7eeec880ec9887-small.jpg"
+  },
+  {
    "id": "pic-ebd64ccef84268fb",
    "kind": "clip",
    "title": "Floating lights",
