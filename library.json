@@ -2,6 +2,28 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-80d8b442c3e34397",
+   "kind": "photo",
+   "title": "Hand drawn arrow",
+   "tags": [
+    "arrow",
+    "pointing",
+    "look",
+    "here",
+    "drawn",
+    "orange",
+    "see-through"
+   ],
+   "w": 1100,
+   "h": 700,
+   "size": 31261,
+   "sha256": "80d8b442c3e34397ca86d5736d0ac99445f2ed2dfc2cfd9f725ec09031a03012",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:48+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-80d8b442c3e34397.png",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-80d8b442c3e34397-small.jpg"
+  },
+  {
    "id": "pic-927510c981295d8d",
    "kind": "photo",
    "title": "Hand drawn circle",
