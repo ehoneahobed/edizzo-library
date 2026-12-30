@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-d0f15400a5f21396",
+   "kind": "photo",
+   "title": "Raised hands in class",
+   "tags": [
+    "classroom",
+    "students",
+    "hands",
+    "question",
+    "answer",
+    "lesson",
+    "teacher",
+    "uniform",
+    "school",
+    "africa"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 814101,
+   "sha256": "d0f15400a5f2139683eebe1598e5f603abf1f3bb65830e9ba4fcd176799b2a66",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:54+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d0f15400a5f21396.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d0f15400a5f21396-small.jpg"
+  },
+  {
    "id": "pic-55317c93e4310505",
    "kind": "photo",
    "title": "Teacher helping a student",
