@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-c9aac3f36471ab9b",
+   "kind": "photo",
+   "title": "Nurse writing on a clipboard",
+   "tags": [
+    "health",
+    "nurse",
+    "scrubs",
+    "clipboard",
+    "writing",
+    "notes",
+    "care",
+    "clinic",
+    "medical",
+    "window light",
+    "person"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 758127,
+   "sha256": "c9aac3f36471ab9bdd115fa15128118d2d38827006920e198d95ccc9905b1cae",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:22:04+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-c9aac3f36471ab9b.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-c9aac3f36471ab9b-small.jpg"
+  },
+  {
    "id": "pic-28175306290c7f9c",
    "kind": "photo",
    "title": "Reading in a library",
