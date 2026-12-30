@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-15b5920460f8cf94",
+   "kind": "photo",
+   "title": "Thinking hard at a screen at night",
+   "tags": [
+    "technology",
+    "man",
+    "thinking",
+    "night",
+    "screen",
+    "focus",
+    "working late",
+    "worried"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1014315,
+   "sha256": "15b5920460f8cf947fb5e1cda181c4b2d3cfa60e775c0f36838b4cca1f1b44c6",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:55:53+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-15b5920460f8cf94.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-15b5920460f8cf94-small.jpg"
+  },
+  {
    "id": "pic-09e863410e88124f",
    "kind": "photo",
    "title": "Phone with a blank screen in a cafe",
