@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-f5cd55c6d2747731",
+   "kind": "photo",
+   "title": "Writing on a bench by the window",
+   "tags": [
+    "work",
+    "writing",
+    "notebook",
+    "bench",
+    "window light",
+    "journal",
+    "ideas",
+    "calm",
+    "quiet",
+    "mug",
+    "person"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1097725,
+   "sha256": "f5cd55c6d2747731aa7598074e33c332dae23a7885fd663d7ca6d36682dd7adc",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:21:41+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-f5cd55c6d2747731.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-f5cd55c6d2747731-small.jpg"
+  },
+  {
    "id": "pic-a7f8910b635d0540",
    "kind": "photo",
    "title": "Soft paper",
