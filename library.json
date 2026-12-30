@@ -2,6 +2,29 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-ee30f006aa50e690",
+   "kind": "photo",
+   "title": "Dark dot grid",
+   "tags": [
+    "background",
+    "dark",
+    "dots",
+    "grid",
+    "tech",
+    "blue",
+    "data",
+    "computer"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "size": 109990,
+   "sha256": "ee30f006aa50e69009423f51251de41e35cb7331500165eeb13d0ffbfb030a36",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ee30f006aa50e690.jpg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ee30f006aa50e690-small.jpg"
+  },
+  {
    "id": "pic-a382e1fe953dc366",
    "kind": "clip",
    "title": "Drifting shapes",
