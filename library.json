@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-66bdd03108228d94",
+   "kind": "photo",
+   "title": "Showing a small device in a workshop",
+   "tags": [
+    "technology",
+    "device",
+    "prototype",
+    "invention",
+    "workshop",
+    "explaining",
+    "electronics",
+    "man",
+    "woman"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 952244,
+   "sha256": "66bdd03108228d941ef28604ba5567c575ee168157d742537bd5290336258b4e",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:01+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-66bdd03108228d94.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-66bdd03108228d94-small.jpg"
+  },
+  {
    "id": "pic-a30d644b9bfd13c3",
    "kind": "photo",
    "title": "Three colleagues talking by a wall of charts",
