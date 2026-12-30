@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-d03a1ec4a24742c6",
+   "kind": "photo",
+   "title": "Handshake across a table",
+   "tags": [
+    "work",
+    "handshake",
+    "agreement",
+    "deal",
+    "meeting",
+    "office",
+    "partners",
+    "welcome",
+    "smiling"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 845280,
+   "sha256": "d03a1ec4a24742c606dd03ab2a5d370b42cfce4ba8b606982af15887442ff9e9",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:04:44+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d03a1ec4a24742c6.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d03a1ec4a24742c6-small.jpg"
+  },
+  {
    "id": "pic-3bf055ca75f459ab",
    "kind": "photo",
    "title": "Senior nurse talking with two colleagues",
