@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-fdec5be0feb8b74f",
+   "kind": "photo",
+   "title": "Midwife handing a newborn to the mother",
+   "tags": [
+    "health",
+    "midwife",
+    "newborn",
+    "baby",
+    "mother",
+    "birth",
+    "maternity",
+    "hospital",
+    "happy"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 625638,
+   "sha256": "fdec5be0feb8b74f11565c9a68c10b40ce9ae400a53b3e387d3ca5efba7ac708",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:09+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fdec5be0feb8b74f.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fdec5be0feb8b74f-small.jpg"
+  },
+  {
    "id": "pic-fd113e330a11e889",
    "kind": "photo",
    "title": "Community nurse visiting an older man",
