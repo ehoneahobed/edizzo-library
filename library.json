@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-19414dcdce98812b",
+   "kind": "photo",
+   "title": "School buildings in the sun",
+   "tags": [
+    "classroom",
+    "school",
+    "building",
+    "outside",
+    "yard",
+    "trees",
+    "africa",
+    "countryside",
+    "village",
+    "morning",
+    "sky"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1236000,
+   "sha256": "19414dcdce98812ba72a6d654c8e6036d57c7b031f036988c212d04918dc0871",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:55+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-19414dcdce98812b.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-19414dcdce98812b-small.jpg"
+  },
+  {
    "id": "pic-a4ecface772284d2",
    "kind": "photo",
    "title": "Teacher at the chalkboard",
