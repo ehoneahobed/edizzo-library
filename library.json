@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-988515020aaeba09",
+   "kind": "photo",
+   "title": "Server room",
+   "tags": [
+    "background",
+    "servers",
+    "data centre",
+    "computers",
+    "network",
+    "tech",
+    "cloud",
+    "internet",
+    "empty room",
+    "warm"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1397200,
+   "sha256": "988515020aaeba09e0b019c53bad895954745fb23534bb219085df6dddcced31",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:38+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-988515020aaeba09.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-988515020aaeba09-small.jpg"
+  },
+  {
    "id": "pic-063292dc991e6228",
    "kind": "photo",
    "title": "Library shelves, out of focus",
