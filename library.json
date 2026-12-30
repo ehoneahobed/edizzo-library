@@ -2,6 +2,27 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-3e6b7afe28316337",
+   "kind": "photo",
+   "title": "Phone frame",
+   "tags": [
+    "phone",
+    "frame",
+    "mobile",
+    "app",
+    "screen",
+    "see-through"
+   ],
+   "w": 640,
+   "h": 1240,
+   "size": 21893,
+   "sha256": "3e6b7afe28316337ff8db2862a623772a4794c314c2545240e4bfa7d4f35cfa6",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-3e6b7afe28316337.png",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-3e6b7afe28316337-small.jpg"
+  },
+  {
    "id": "pic-4f4c72cb4f9bc951",
    "kind": "photo",
    "title": "Speech bubble",
