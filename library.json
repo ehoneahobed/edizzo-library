@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-f8eb0751f66eac8f",
+   "kind": "photo",
+   "title": "Choosing coloured paper",
+   "tags": [
+    "work",
+    "paper",
+    "colours",
+    "design",
+    "craft",
+    "creative",
+    "choosing",
+    "art",
+    "handmade",
+    "table",
+    "person"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 824493,
+   "sha256": "f8eb0751f66eac8f2d89805f739c3839a85db9985e2aee9cb4f4791e2c9a53e6",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:21:50+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-f8eb0751f66eac8f.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-f8eb0751f66eac8f-small.jpg"
+  },
+  {
    "id": "pic-9793ab5cb0fca11f",
    "kind": "photo",
    "title": "Checking the servers",
