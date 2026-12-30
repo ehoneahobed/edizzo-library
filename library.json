@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-d194f27fb6bb4b62",
+   "kind": "photo",
+   "title": "Pale green curtain",
+   "tags": [
+    "background",
+    "curtain",
+    "clinic",
+    "hospital",
+    "ward",
+    "daylight",
+    "green",
+    "soft",
+    "calm"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 768004,
+   "sha256": "d194f27fb6bb4b62ff7f7e83c1c563eb81e0dd91c5cad95c674e4ecd8943aaf8",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:45+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d194f27fb6bb4b62.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d194f27fb6bb4b62-small.jpg"
+  },
+  {
    "id": "pic-300c90bea4a64016",
    "kind": "photo",
    "title": "Empty lecture hall",
