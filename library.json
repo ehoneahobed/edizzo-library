@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-a1bfda3d2261fd72",
+   "kind": "photo",
+   "title": "Physiotherapist helping with an arm exercise",
+   "tags": [
+    "health",
+    "physiotherapist",
+    "physiotherapy",
+    "exercise",
+    "arm",
+    "shoulder",
+    "older",
+    "rehabilitation",
+    "recovery"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 913050,
+   "sha256": "a1bfda3d2261fd72efbb372c00505e742214abe0a4fc437870ef508ad578ca9c",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:53+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a1bfda3d2261fd72.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a1bfda3d2261fd72-small.jpg"
+  },
+  {
    "id": "pic-9719064bb0074e80",
    "kind": "photo",
    "title": "Doctor and analyst looking at a tablet",
