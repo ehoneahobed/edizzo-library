@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4009a73672404dba",
+   "kind": "photo",
+   "title": "Counting tablets in a pharmacy",
+   "tags": [
+    "health",
+    "hands",
+    "tablets",
+    "pills",
+    "medicine",
+    "pharmacy",
+    "gloves",
+    "counting",
+    "close-up"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 788558,
+   "sha256": "4009a73672404dbadb59b6c0a45aa61b39b25fea1438ad28f671104fdf23c1e0",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:33+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4009a73672404dba.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4009a73672404dba-small.jpg"
+  },
+  {
    "id": "pic-d6318f1b28cb9e8e",
    "kind": "photo",
    "title": "Doctor on a laptop call",
