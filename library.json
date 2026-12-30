@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-0ac82d3033989b12",
+   "kind": "photo",
+   "title": "Orange network cables",
+   "tags": [
+    "technology",
+    "network",
+    "cables",
+    "internet",
+    "switch",
+    "servers",
+    "ports",
+    "data centre",
+    "close-up"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 974914,
+   "sha256": "0ac82d3033989b12f719d0d8e63a26458f0163abb85ca8dce3f0bf7bcf6540a8",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:04:53+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-0ac82d3033989b12.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-0ac82d3033989b12-small.jpg"
+  },
+  {
    "id": "pic-05c7c95ca0080256",
    "kind": "photo",
    "title": "Job interview",
