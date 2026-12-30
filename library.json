@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-2c0ec320a6ba9706",
+   "kind": "photo",
+   "title": "Hand drawing shapes in chalk",
+   "tags": [
+    "classroom",
+    "hand",
+    "chalk",
+    "blackboard",
+    "maths",
+    "geometry",
+    "drawing",
+    "close-up"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 629426,
+   "sha256": "2c0ec320a6ba9706e66524cd7de3139d109747ad44015445cd5fd178080687b3",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:28+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-2c0ec320a6ba9706.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-2c0ec320a6ba9706-small.jpg"
+  },
+  {
    "id": "pic-595b92d9195a2aa8",
    "kind": "photo",
    "title": "Girl reading aloud in class",
