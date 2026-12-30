@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-55317c93e4310505",
+   "kind": "photo",
+   "title": "Teacher helping a student",
+   "tags": [
+    "classroom",
+    "teacher",
+    "student",
+    "helping",
+    "notebook",
+    "explaining",
+    "support",
+    "maths",
+    "tutor"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 926195,
+   "sha256": "55317c93e43105056613945252d7176d533154a03ebc7268924a9a4c5550dc2d",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-55317c93e4310505.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-55317c93e4310505-small.jpg"
+  },
+  {
    "id": "pic-1e7b7db06be4e386",
    "kind": "photo",
    "title": "Teacher smiling at the camera",
