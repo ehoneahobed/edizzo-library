@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-9a383b23142baf88",
+   "kind": "photo",
+   "title": "Online lesson at home",
+   "tags": [
+    "classroom",
+    "boy",
+    "laptop",
+    "headphones",
+    "online learning",
+    "home",
+    "kitchen",
+    "homework"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 567817,
+   "sha256": "9a383b23142baf88fc906f1588b8b946aaf0426cff98e1ff95f9f405ccc40d30",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:14+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9a383b23142baf88.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9a383b23142baf88-small.jpg"
+  },
+  {
    "id": "pic-e6d967acb3b80fce",
    "kind": "photo",
    "title": "Teacher recording a lesson",
