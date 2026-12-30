@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-ddaaf10f53a623ad",
+   "kind": "photo",
+   "title": "Hospital team in a short meeting",
+   "tags": [
+    "health",
+    "team",
+    "meeting",
+    "nurses",
+    "hospital",
+    "colleagues",
+    "scrubs",
+    "discussion",
+    "evening"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 987896,
+   "sha256": "ddaaf10f53a623adc717b89466e3a4ba848a05ee1294c24b2a39dacd04f39b4f",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:15+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ddaaf10f53a623ad.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ddaaf10f53a623ad-small.jpg"
+  },
+  {
    "id": "pic-fdec5be0feb8b74f",
    "kind": "photo",
    "title": "Midwife handing a newborn to the mother",
