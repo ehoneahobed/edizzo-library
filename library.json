@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-6f32fc4e2a79acc8",
+   "kind": "photo",
+   "title": "Desk in the morning sun",
+   "tags": [
+    "background",
+    "desk",
+    "wood",
+    "sunlight",
+    "table",
+    "morning",
+    "office",
+    "warm",
+    "shadow"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1047496,
+   "sha256": "6f32fc4e2a79acc8084c19e57f652a76c6a89bfa2a3510b423ddd327c525608d",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:24+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-6f32fc4e2a79acc8.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-6f32fc4e2a79acc8-small.jpg"
+  },
+  {
    "id": "pic-c4fbc3bf1636609b",
    "kind": "photo",
    "title": "Linen cloth",
