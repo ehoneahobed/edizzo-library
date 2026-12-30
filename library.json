@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-92361f404a365cbf",
+   "kind": "photo",
+   "title": "Robot arm stacking wooden blocks",
+   "tags": [
+    "technology",
+    "robot",
+    "robot arm",
+    "automation",
+    "blocks",
+    "workshop",
+    "engineer",
+    "machine"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 836052,
+   "sha256": "92361f404a365cbfc9fc4a8aa1d9475a4a80997bf25b60fdcad39ade12e1783d",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:12+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-92361f404a365cbf.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-92361f404a365cbf-small.jpg"
+  },
+  {
    "id": "pic-5cd276286069886f",
    "kind": "photo",
    "title": "Human hand and robot hand with a pencil",
