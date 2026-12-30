@@ -2,6 +2,29 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4f4c72cb4f9bc951",
+   "kind": "photo",
+   "title": "Speech bubble",
+   "tags": [
+    "speech",
+    "bubble",
+    "quote",
+    "talk",
+    "say",
+    "comment",
+    "white",
+    "see-through"
+   ],
+   "w": 1100,
+   "h": 760,
+   "size": 24682,
+   "sha256": "4f4c72cb4f9bc951200e47191f4f9e3f98fd35558c8844006b3ea009f0d0a8d7",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4f4c72cb4f9bc951.png",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4f4c72cb4f9bc951-small.jpg"
+  },
+  {
    "id": "pic-9632118f9f68a61e",
    "kind": "photo",
    "title": "Torn paper strip",
