@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-1334abd229825fc1",
+   "kind": "photo",
+   "title": "Two people laughing at a laptop",
+   "tags": [
+    "technology",
+    "developers",
+    "coding",
+    "laptop",
+    "laughing",
+    "teamwork",
+    "pointing",
+    "office"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 673051,
+   "sha256": "1334abd229825fc18ee689ebb8b475d7e4cb1ab683b97030ffd04076c5018c05",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:17+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1334abd229825fc1.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1334abd229825fc1-small.jpg"
+  },
+  {
    "id": "pic-92361f404a365cbf",
    "kind": "photo",
    "title": "Robot arm stacking wooden blocks",
