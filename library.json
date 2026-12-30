@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-9253ebe75fe1d0b4",
+   "kind": "photo",
+   "title": "Student looking out of the window",
+   "tags": [
+    "classroom",
+    "student",
+    "girl",
+    "thinking",
+    "window",
+    "daydream",
+    "quiet",
+    "dreaming",
+    "future"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 623958,
+   "sha256": "9253ebe75fe1d0b496900f7f382d153fae7a44ea53aeeef5274fe79d68961e13",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:30:46+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9253ebe75fe1d0b4.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9253ebe75fe1d0b4-small.jpg"
+  },
+  {
    "id": "pic-f30b888da07907d8",
    "kind": "photo",
    "title": "Children walking to school",
