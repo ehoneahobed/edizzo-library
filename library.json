@@ -2,6 +2,28 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-33105ee57c2bf2f9",
+   "kind": "photo",
+   "title": "Browser window",
+   "tags": [
+    "browser",
+    "window",
+    "website",
+    "frame",
+    "screen",
+    "web",
+    "see-through"
+   ],
+   "w": 1600,
+   "h": 1000,
+   "size": 20792,
+   "sha256": "33105ee57c2bf2f9365a526ad385bf5fdeaeca4d771f740d3fd6c973369260e7",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-33105ee57c2bf2f9.png",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-33105ee57c2bf2f9-small.jpg"
+  },
+  {
    "id": "pic-3e6b7afe28316337",
    "kind": "photo",
    "title": "Phone frame",
