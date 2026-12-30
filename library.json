@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-d2d93eaba69a29da",
+   "kind": "photo",
+   "title": "Two girls building a robot",
+   "tags": [
+    "classroom",
+    "robot",
+    "robotics",
+    "girls",
+    "engineering",
+    "coding",
+    "school",
+    "teamwork"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 777630,
+   "sha256": "d2d93eaba69a29daf68829aa2b736aaf06a20052ac688cacf1e559dbb369c465",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:30:55+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d2d93eaba69a29da.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d2d93eaba69a29da-small.jpg"
+  },
+  {
    "id": "pic-0d19ad82f0a0377b",
    "kind": "photo",
    "title": "Adults learning computers",
