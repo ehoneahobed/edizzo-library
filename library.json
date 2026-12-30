@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-a30d644b9bfd13c3",
+   "kind": "photo",
+   "title": "Three colleagues talking by a wall of charts",
+   "tags": [
+    "technology",
+    "team",
+    "data",
+    "charts",
+    "wall",
+    "colleagues",
+    "explaining",
+    "office",
+    "planning"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 768274,
+   "sha256": "a30d644b9bfd13c3c7f987202860edd828da4db18f0ddf374ad4e044501d1aa2",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:55:57+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a30d644b9bfd13c3.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a30d644b9bfd13c3-small.jpg"
+  },
+  {
    "id": "pic-15b5920460f8cf94",
    "kind": "photo",
    "title": "Thinking hard at a screen at night",
