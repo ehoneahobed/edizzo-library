@@ -2,6 +2,28 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-5ba8a53d83194d3d",
+   "kind": "photo",
+   "title": "Evening gradient",
+   "tags": [
+    "background",
+    "gradient",
+    "sunset",
+    "evening",
+    "purple",
+    "orange",
+    "warm"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "size": 226042,
+   "sha256": "5ba8a53d83194d3d8ded7f06b4814a11dd2e6621ea9963f24ef7f331b495ffcf",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-5ba8a53d83194d3d.jpg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-5ba8a53d83194d3d-small.jpg"
+  },
+  {
    "id": "pic-1d221f4744960557",
    "kind": "photo",
    "title": "Teal waves",
