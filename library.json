@@ -2,6 +2,28 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-a7f8910b635d0540",
+   "kind": "photo",
+   "title": "Soft paper",
+   "tags": [
+    "background",
+    "paper",
+    "cream",
+    "warm",
+    "calm",
+    "texture",
+    "plain"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "size": 397640,
+   "sha256": "a7f8910b635d05400811001bac8324d6e912910436e483007d3cb36f09b08b0c",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:50+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a7f8910b635d0540.jpg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a7f8910b635d0540-small.jpg"
+  },
+  {
    "id": "pic-580e5a271c7b0f7e",
    "kind": "photo",
    "title": "Window light on a wall",
