@@ -2,6 +2,34 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-1700b3edc8f668e1",
+   "kind": "photo",
+   "title": "Thinking at a table, with a cloth",
+   "tags": [
+    "work",
+    "notebook",
+    "thinking",
+    "planning",
+    "journal",
+    "mug",
+    "linen",
+    "table",
+    "window light",
+    "calm",
+    "person",
+    "home"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1003249,
+   "sha256": "1700b3edc8f668e1a5d4aaeefdbf146111ba978f426a16b7b3cb8764516a80a1",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:22:09+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1700b3edc8f668e1.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1700b3edc8f668e1-small.jpg"
+  },
+  {
    "id": "pic-c9aac3f36471ab9b",
    "kind": "photo",
    "title": "Nurse writing on a clipboard",
