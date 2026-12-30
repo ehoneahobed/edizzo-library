@@ -2,6 +2,29 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-124132e9af205e25",
+   "kind": "photo",
+   "title": "Chalkboard",
+   "tags": [
+    "background",
+    "chalkboard",
+    "blackboard",
+    "school",
+    "lesson",
+    "teach",
+    "green",
+    "class"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "size": 121469,
+   "sha256": "124132e9af205e251097fe7430458fc6821fa744f1790d0698b45a56549292cf",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-124132e9af205e25.jpg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-124132e9af205e25-small.jpg"
+  },
+  {
    "id": "pic-5ba8a53d83194d3d",
    "kind": "photo",
    "title": "Evening gradient",
