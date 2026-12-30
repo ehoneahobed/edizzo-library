@@ -2,6 +2,27 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-927510c981295d8d",
+   "kind": "photo",
+   "title": "Hand drawn circle",
+   "tags": [
+    "circle",
+    "highlight",
+    "important",
+    "drawn",
+    "yellow",
+    "see-through"
+   ],
+   "w": 1200,
+   "h": 700,
+   "size": 34657,
+   "sha256": "927510c981295d8d879881dc654595230bc05f755fc10a4a204fcabc7d660ef4",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:48+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-927510c981295d8d.png",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-927510c981295d8d-small.jpg"
+  },
+  {
    "id": "pic-259969d0c8059b4a",
    "kind": "photo",
    "title": "Hand drawn underline",
