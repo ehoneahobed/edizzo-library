@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-25ee708acc47c307",
+   "kind": "photo",
+   "title": "Two students at a laptop",
+   "tags": [
+    "classroom",
+    "students",
+    "laptop",
+    "together",
+    "teamwork",
+    "group work",
+    "school",
+    "study",
+    "friends",
+    "teenager"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 995820,
+   "sha256": "25ee708acc47c307cf52db39090a783e3cfe0f92090248adabc0ca14a7177ff4",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-25ee708acc47c307.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-25ee708acc47c307-small.jpg"
+  },
+  {
    "id": "pic-e433111be1ece4e4",
    "kind": "photo",
    "title": "Student writing in a notebook",
