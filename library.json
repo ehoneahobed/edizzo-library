@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-8455807361964ecc",
+   "kind": "photo",
+   "title": "Engineer in a server room",
+   "tags": [
+    "technology",
+    "engineer",
+    "woman",
+    "server room",
+    "data centre",
+    "laptop",
+    "smiling",
+    "camera",
+    "portrait"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 927258,
+   "sha256": "8455807361964ecc1083143669972bf382694815c3819adbcf85cede86efe1de",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:29+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-8455807361964ecc.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-8455807361964ecc-small.jpg"
+  },
+  {
    "id": "pic-76164a5125fd7c87",
    "kind": "photo",
    "title": "Cooking with a phone on the counter",
