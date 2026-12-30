@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-05c7c95ca0080256",
+   "kind": "photo",
+   "title": "Job interview",
+   "tags": [
+    "work",
+    "interview",
+    "job",
+    "office",
+    "talking",
+    "career",
+    "hiring",
+    "meeting",
+    "blazer",
+    "confident"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 710184,
+   "sha256": "05c7c95ca0080256913021eab2031c9c48ed274e5687fc306a214abc5d764af3",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:04:48+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-05c7c95ca0080256.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-05c7c95ca0080256-small.jpg"
+  },
+  {
    "id": "pic-d03a1ec4a24742c6",
    "kind": "photo",
    "title": "Handshake across a table",
