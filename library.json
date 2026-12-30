@@ -2,6 +2,35 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-698389941789d475",
+   "kind": "photo",
+   "title": "Writing under a tree",
+   "tags": [
+    "classroom",
+    "school",
+    "student",
+    "outdoors",
+    "tree",
+    "writing",
+    "notebook",
+    "homework",
+    "study",
+    "learning",
+    "uniform",
+    "sunlight",
+    "child"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1165446,
+   "sha256": "698389941789d475dfd37c3c857484f8f8c7bd62fc4278bf2039291b63d3a6f4",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:43:07+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-698389941789d475.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-698389941789d475-small.jpg"
+  },
+  {
    "id": "pic-ba985c7a670b9a52",
    "kind": "photo",
    "title": "Student in a computer room",
