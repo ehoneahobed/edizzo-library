@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-c4eac88d31c92039",
+   "kind": "photo",
+   "title": "Farmer flying a drone over a field",
+   "tags": [
+    "technology",
+    "drone",
+    "farm",
+    "farmer",
+    "field",
+    "agriculture",
+    "morning",
+    "hills",
+    "africa",
+    "headwrap"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 808514,
+   "sha256": "c4eac88d31c920395db2d468ac02b7e6e455fe2b96e8b464f285a90faeb262ad",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:05:17+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-c4eac88d31c92039.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-c4eac88d31c92039-small.jpg"
+  },
+  {
    "id": "pic-4520030594c4dafd",
    "kind": "photo",
    "title": "Repairing an open laptop",
