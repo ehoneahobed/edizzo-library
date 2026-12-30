@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-e02f3927383fa619",
+   "kind": "photo",
+   "title": "Bare concrete room",
+   "tags": [
+    "background",
+    "wall",
+    "concrete",
+    "plaster",
+    "empty room",
+    "studio",
+    "plain",
+    "neutral",
+    "texture"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1047657,
+   "sha256": "e02f3927383fa6195b2fb8e6fa2709a8269d94c4b1a977c7d7b23485afe29acb",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:15+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e02f3927383fa619.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e02f3927383fa619-small.jpg"
+  },
+  {
    "id": "pic-3ada9aad9e7934cb",
    "kind": "photo",
    "title": "Thinking at a table",
