@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-b533a0b9c9ba0e9d",
+   "kind": "photo",
+   "title": "Writing late at night",
+   "tags": [
+    "work",
+    "night",
+    "lamp",
+    "writing",
+    "notebook",
+    "studying",
+    "focus",
+    "late",
+    "desk",
+    "evening",
+    "person"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1047823,
+   "sha256": "b533a0b9c9ba0e9d721a5ec22320b60128b7cd2ec2cfbc1c3698ad1ee7b4a678",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:21:55+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b533a0b9c9ba0e9d.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b533a0b9c9ba0e9d-small.jpg"
+  },
+  {
    "id": "pic-f8eb0751f66eac8f",
    "kind": "photo",
    "title": "Choosing coloured paper",
