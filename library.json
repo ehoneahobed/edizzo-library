@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-b35ce30bdb712c4e",
+   "kind": "photo",
+   "title": "Worried woman looking at a tablet",
+   "tags": [
+    "technology",
+    "tablet",
+    "worried",
+    "online safety",
+    "scam",
+    "older",
+    "woman",
+    "home",
+    "reading",
+    "confused"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 666674,
+   "sha256": "b35ce30bdb712c4ec6e79f3ab8efc2e9b8df08f3da6e718d55ba96d6c540116a",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:05:06+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b35ce30bdb712c4e.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b35ce30bdb712c4e-small.jpg"
+  },
+  {
    "id": "pic-4cbd9e79918cbbec",
    "kind": "photo",
    "title": "Older man laughing on a tablet call",
