@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-76164a5125fd7c87",
+   "kind": "photo",
+   "title": "Cooking with a phone on the counter",
+   "tags": [
+    "technology",
+    "man",
+    "phone",
+    "voice assistant",
+    "cooking",
+    "kitchen",
+    "home",
+    "smiling"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 868173,
+   "sha256": "76164a5125fd7c87dfc52a635acfc4d8996485990940a6557357bcc08b78d29f",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:23+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-76164a5125fd7c87.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-76164a5125fd7c87-small.jpg"
+  },
+  {
    "id": "pic-1334abd229825fc1",
    "kind": "photo",
    "title": "Two people laughing at a laptop",
