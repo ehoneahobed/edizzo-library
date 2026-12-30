@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-deff84a82da5dc14",
+   "kind": "photo",
+   "title": "Technician in a server room",
+   "tags": [
+    "technology",
+    "technician",
+    "engineer",
+    "servers",
+    "data centre",
+    "cables",
+    "network",
+    "tablet",
+    "computers",
+    "man"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1083435,
+   "sha256": "deff84a82da5dc143cb87e20fbb4f5bbfed71f52335c535b7336fca483009e02",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:53:24+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-deff84a82da5dc14.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-deff84a82da5dc14-small.jpg"
+  },
+  {
    "id": "pic-698389941789d475",
    "kind": "photo",
    "title": "Writing under a tree",
