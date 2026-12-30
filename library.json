@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-e1f7a1d107de7fa1",
+   "kind": "photo",
+   "title": "Taking a pulse at the wrist",
+   "tags": [
+    "health",
+    "hands",
+    "pulse",
+    "wrist",
+    "nurse",
+    "patient",
+    "care",
+    "close-up"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 809584,
+   "sha256": "e1f7a1d107de7fa12b22369870c87d2e90ee8c19a08beccc0802913efcda9dba",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:38+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e1f7a1d107de7fa1.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e1f7a1d107de7fa1-small.jpg"
+  },
+  {
    "id": "pic-4009a73672404dba",
    "kind": "photo",
    "title": "Counting tablets in a pharmacy",
