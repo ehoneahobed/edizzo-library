@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-1dec0851550c607e",
+   "kind": "photo",
+   "title": "Light plywood",
+   "tags": [
+    "background",
+    "wood",
+    "plywood",
+    "table",
+    "texture",
+    "light",
+    "warm",
+    "plain"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 934017,
+   "sha256": "1dec0851550c607ebdb64e8b1ef97d9a65094c8aae081e4a73d93cb7e6dfc1c6",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:33:00+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1dec0851550c607e.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1dec0851550c607e-small.jpg"
+  },
+  {
    "id": "pic-4ec242f938cc7d86",
    "kind": "photo",
    "title": "Rain on a window",
