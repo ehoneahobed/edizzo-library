@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-6917bc990bfd23f1",
+   "kind": "photo",
+   "title": "Writing on a clipboard",
+   "tags": [
+    "health",
+    "hand",
+    "writing",
+    "clipboard",
+    "notes",
+    "stethoscope",
+    "pen",
+    "paper",
+    "close-up"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 732034,
+   "sha256": "6917bc990bfd23f1a0d786629fd8fd9eeb3dd4c05de73aea9c6b0fd4c0c897b4",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:39+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-6917bc990bfd23f1.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-6917bc990bfd23f1-small.jpg"
+  },
+  {
    "id": "pic-cea1f2ea9c17759e",
    "kind": "photo",
    "title": "Doctor listening to a worried woman",
