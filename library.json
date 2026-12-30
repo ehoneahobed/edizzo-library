@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-db409355bb9c68ff",
+   "kind": "photo",
+   "title": "Nurse with a tablet in a hospital",
+   "tags": [
+    "health",
+    "nurse",
+    "hospital",
+    "tablet",
+    "stethoscope",
+    "scrubs",
+    "medical",
+    "team",
+    "corridor",
+    "talking",
+    "woman"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 831301,
+   "sha256": "db409355bb9c68ff96930b9a42028e87c7cebadaf18f6f16dbaf5e927d765c7c",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:53:28+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-db409355bb9c68ff.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-db409355bb9c68ff-small.jpg"
+  },
+  {
    "id": "pic-deff84a82da5dc14",
    "kind": "photo",
    "title": "Technician in a server room",
