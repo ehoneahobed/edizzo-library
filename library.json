@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-50a3595db24c71c3",
+   "kind": "photo",
+   "title": "Teacher in a white shirt and tie",
+   "tags": [
+    "classroom",
+    "teacher",
+    "man",
+    "smiling",
+    "explaining",
+    "smart board",
+    "screen",
+    "school",
+    "lesson"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 635592,
+   "sha256": "50a3595db24c71c3a745fcc87abb679a7e9e6a6c5db399c23726c17330ec7f3c",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:06+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-50a3595db24c71c3.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-50a3595db24c71c3-small.jpg"
+  },
+  {
    "id": "pic-b488b95e1cdd3c4c",
    "kind": "photo",
    "title": "Three students laughing at a laptop",
