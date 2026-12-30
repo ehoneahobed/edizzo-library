@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4ec242f938cc7d86",
+   "kind": "photo",
+   "title": "Rain on a window",
+   "tags": [
+    "background",
+    "rain",
+    "window",
+    "evening",
+    "city lights",
+    "blurred",
+    "blue",
+    "calm"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 669829,
+   "sha256": "4ec242f938cc7d86bcead4bb107897ad00744106ab0d7f8c9846592c6c3415ec",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:55+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4ec242f938cc7d86.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4ec242f938cc7d86-small.jpg"
+  },
+  {
    "id": "pic-4b83c87a326bb11d",
    "kind": "photo",
    "title": "Indigo cloth",
