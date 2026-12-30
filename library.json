@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4cbd9e79918cbbec",
+   "kind": "photo",
+   "title": "Older man laughing on a tablet call",
+   "tags": [
+    "technology",
+    "tablet",
+    "video call",
+    "older",
+    "man",
+    "laughing",
+    "family",
+    "home",
+    "happy"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 809240,
+   "sha256": "4cbd9e79918cbbece2830a3a7141a7e4bd634bedec68335f2ec795fc6b142996",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:04:59+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4cbd9e79918cbbec.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4cbd9e79918cbbec-small.jpg"
+  },
+  {
    "id": "pic-0ac82d3033989b12",
    "kind": "photo",
    "title": "Orange network cables",
