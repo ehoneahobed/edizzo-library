@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-9793ab5cb0fca11f",
+   "kind": "photo",
+   "title": "Checking the servers",
+   "tags": [
+    "technology",
+    "servers",
+    "data centre",
+    "computer",
+    "network",
+    "it",
+    "engineer",
+    "clipboard",
+    "lights",
+    "work",
+    "person"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 909101,
+   "sha256": "9793ab5cb0fca11f553638d3f04d44a353bf5f1ee522a1e03d3001af51b45213",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:21:46+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9793ab5cb0fca11f.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9793ab5cb0fca11f-small.jpg"
+  },
+  {
    "id": "pic-f5cd55c6d2747731",
    "kind": "photo",
    "title": "Writing on a bench by the window",
