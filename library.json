@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-1e7b7db06be4e386",
+   "kind": "photo",
+   "title": "Teacher smiling at the camera",
+   "tags": [
+    "classroom",
+    "teacher",
+    "woman",
+    "portrait",
+    "smiling",
+    "camera",
+    "africa",
+    "print dress",
+    "school"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1062749,
+   "sha256": "1e7b7db06be4e386e273dc624d05389e4cf2ffac3da274415e4a5b4fe71be3f8",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:42+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1e7b7db06be4e386.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-1e7b7db06be4e386-small.jpg"
+  },
+  {
    "id": "pic-8b0a4f82f91f2d17",
    "kind": "photo",
    "title": "Science experiment",
