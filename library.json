@@ -2,6 +2,27 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-259969d0c8059b4a",
+   "kind": "photo",
+   "title": "Hand drawn underline",
+   "tags": [
+    "underline",
+    "highlight",
+    "important",
+    "drawn",
+    "teal",
+    "see-through"
+   ],
+   "w": 1400,
+   "h": 260,
+   "size": 20294,
+   "sha256": "259969d0c8059b4a138c27a180ad08b09adfb3ade64d2df2e3eb67319df82664",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-259969d0c8059b4a.png",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-259969d0c8059b4a-small.jpg"
+  },
+  {
    "id": "pic-4d6fcc3b875bc7db",
    "kind": "photo",
    "title": "Sticky note",
