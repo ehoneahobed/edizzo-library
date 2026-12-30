@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-3b791487d50cb3ba",
+   "kind": "photo",
+   "title": "Terracotta wall",
+   "tags": [
+    "background",
+    "wall",
+    "terracotta",
+    "orange",
+    "studio",
+    "warm",
+    "spotlight",
+    "plain"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 832894,
+   "sha256": "3b791487d50cb3ba00867102207ce2739f93377eb525b6120df9a31398774a5a",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:16+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-3b791487d50cb3ba.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-3b791487d50cb3ba-small.jpg"
+  },
+  {
    "id": "pic-8eeec205d5d0c31a",
    "kind": "photo",
    "title": "Leaf shadows on a white wall",
