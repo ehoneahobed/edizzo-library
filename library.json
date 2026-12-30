@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-d1ede7798c9accd5",
+   "kind": "photo",
+   "title": "Green chalkboard",
+   "tags": [
+    "background",
+    "chalkboard",
+    "blackboard",
+    "school",
+    "green",
+    "wall",
+    "classroom wall",
+    "plain"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 864003,
+   "sha256": "d1ede7798c9accd57f785e0d596057719e4168ae6b84d424cf00cf37230c0ed2",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:33:06+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d1ede7798c9accd5.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d1ede7798c9accd5-small.jpg"
+  },
+  {
    "id": "pic-1dec0851550c607e",
    "kind": "photo",
    "title": "Light plywood",
