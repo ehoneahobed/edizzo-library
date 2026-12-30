@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-e14f003ba99da97a",
+   "kind": "photo",
+   "title": "Presenting charts on a big screen",
+   "tags": [
+    "work",
+    "presentation",
+    "charts",
+    "screen",
+    "meeting",
+    "office",
+    "business",
+    "data",
+    "explaining",
+    "kente",
+    "woman"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 888399,
+   "sha256": "e14f003ba99da97a9314cbdcf7faf39615585f7cfa11fa8e29f6aebb022a4479",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:53:33+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e14f003ba99da97a.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e14f003ba99da97a-small.jpg"
+  },
+  {
    "id": "pic-db409355bb9c68ff",
    "kind": "photo",
    "title": "Nurse with a tablet in a hospital",
