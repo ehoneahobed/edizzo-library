@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-fa481138d7df9095",
+   "kind": "photo",
+   "title": "Leaving the hospital in the morning",
+   "tags": [
+    "health",
+    "nurse",
+    "leaving",
+    "hospital",
+    "doors",
+    "morning",
+    "career change",
+    "hope",
+    "walking",
+    "new start"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 926738,
+   "sha256": "fa481138d7df9095389b742f4c53ce0c9153aa528cc02959798a79f49fcc7dce",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:20+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fa481138d7df9095.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fa481138d7df9095-small.jpg"
+  },
+  {
    "id": "pic-ddaaf10f53a623ad",
    "kind": "photo",
    "title": "Hospital team in a short meeting",
