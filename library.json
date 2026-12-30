@@ -2,6 +2,29 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-46684b52f2af8296",
+   "kind": "photo",
+   "title": "Hands typing on a keyboard",
+   "tags": [
+    "classroom",
+    "hands",
+    "typing",
+    "keyboard",
+    "computer",
+    "close-up",
+    "school"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 571691,
+   "sha256": "46684b52f2af8296322e9be5f6a6a98e0318458691f75a7a405642cb488c3292",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:33+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-46684b52f2af8296.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-46684b52f2af8296-small.jpg"
+  },
+  {
    "id": "pic-2c0ec320a6ba9706",
    "kind": "photo",
    "title": "Hand drawing shapes in chalk",
