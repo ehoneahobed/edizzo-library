@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-f30b888da07907d8",
+   "kind": "photo",
+   "title": "Children walking to school",
+   "tags": [
+    "classroom",
+    "children",
+    "school",
+    "morning",
+    "backpacks",
+    "uniform",
+    "walking",
+    "africa",
+    "outside"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1071846,
+   "sha256": "f30b888da07907d8134726089794dbf037b414b44d6ffae7cde0b35f7a83347f",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:30:39+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-f30b888da07907d8.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-f30b888da07907d8-small.jpg"
+  },
+  {
    "id": "pic-860144ef640e4af0",
    "kind": "photo",
    "title": "Teacher at a smart board",
