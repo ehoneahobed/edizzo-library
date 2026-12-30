@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4520030594c4dafd",
+   "kind": "photo",
+   "title": "Repairing an open laptop",
+   "tags": [
+    "technology",
+    "repair",
+    "laptop",
+    "screwdriver",
+    "technician",
+    "workshop",
+    "electronics",
+    "computer",
+    "fixing"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 775007,
+   "sha256": "4520030594c4dafdee84d28545632a415a0971d9862602d64e62d3674a9b5222",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:05:11+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4520030594c4dafd.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4520030594c4dafd-small.jpg"
+  },
+  {
    "id": "pic-b35ce30bdb712c4e",
    "kind": "photo",
    "title": "Worried woman looking at a tablet",
