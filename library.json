@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-84cc8b4bc2846bb7",
+   "kind": "photo",
+   "title": "Nurse smiling at the camera",
+   "tags": [
+    "health",
+    "nurse",
+    "man",
+    "portrait",
+    "smiling",
+    "camera",
+    "hospital",
+    "ward",
+    "stethoscope",
+    "scrubs"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 692631,
+   "sha256": "84cc8b4bc2846bb717041fea5a950b912f782084877ef60518dd54ccf1201609",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:52+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-84cc8b4bc2846bb7.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-84cc8b4bc2846bb7-small.jpg"
+  },
+  {
    "id": "pic-34c2f74ab0d0ebd0",
    "kind": "photo",
    "title": "Tired nurse resting on a bench",
