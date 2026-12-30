@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-2067823e349f171e",
+   "kind": "photo",
+   "title": "Pharmacist handing over a paper bag",
+   "tags": [
+    "health",
+    "pharmacist",
+    "pharmacy",
+    "customer",
+    "counter",
+    "medicine",
+    "smiling",
+    "service"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 772709,
+   "sha256": "2067823e349f171e650b7c6295eca862a0bda5e55b9dcc7924c2081fe1f7ca38",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:58:04+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-2067823e349f171e.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-2067823e349f171e-small.jpg"
+  },
+  {
    "id": "pic-0ba5357e84d89d9a",
    "kind": "photo",
    "title": "Pharmacist checking boxes with a tablet",
