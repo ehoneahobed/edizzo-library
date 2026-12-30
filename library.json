@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-9719064bb0074e80",
+   "kind": "photo",
+   "title": "Doctor and analyst looking at a tablet",
+   "tags": [
+    "health",
+    "doctor",
+    "analyst",
+    "tablet",
+    "data",
+    "health data",
+    "teamwork",
+    "window"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 636727,
+   "sha256": "9719064bb0074e80b943d0fd91180499bcbba7a618086d1eb64d1f64e491d387",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9719064bb0074e80.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-9719064bb0074e80-small.jpg"
+  },
+  {
    "id": "pic-d8467b5c478e0271",
    "kind": "photo",
    "title": "Grandmother and child in a waiting room",
