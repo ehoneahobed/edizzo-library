@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-ba985c7a670b9a52",
+   "kind": "photo",
+   "title": "Student in a computer room",
+   "tags": [
+    "classroom",
+    "computer room",
+    "student",
+    "school",
+    "keyboard",
+    "typing",
+    "learning",
+    "uniform",
+    "teenager",
+    "lesson"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 994358,
+   "sha256": "ba985c7a670b9a52df9694e71481410ef04b5db08de4319e8162aa3268ce4b31",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:43:02+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ba985c7a670b9a52.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ba985c7a670b9a52-small.jpg"
+  },
+  {
    "id": "pic-19414dcdce98812b",
    "kind": "photo",
    "title": "School buildings in the sun",
