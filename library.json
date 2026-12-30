@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-aa1287efb0da88ac",
+   "kind": "photo",
+   "title": "Office window at night",
+   "tags": [
+    "background",
+    "office",
+    "night",
+    "city",
+    "window",
+    "lamp",
+    "dark",
+    "evening"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 848264,
+   "sha256": "aa1287efb0da88ac58e59dfafd1b659864c2a28da78063a112c5df931c6da436",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:26+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-aa1287efb0da88ac.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-aa1287efb0da88ac-small.jpg"
+  },
+  {
    "id": "pic-678b2be5e13c9289",
    "kind": "photo",
    "title": "Handmade paper",
