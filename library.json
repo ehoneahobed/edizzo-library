@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-e433111be1ece4e4",
+   "kind": "photo",
+   "title": "Student writing in a notebook",
+   "tags": [
+    "classroom",
+    "student",
+    "writing",
+    "notebook",
+    "homework",
+    "exam",
+    "study",
+    "school",
+    "pencil",
+    "books",
+    "teenager"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1015391,
+   "sha256": "e433111be1ece4e4d5822c7a29d07c4721007a79d5d3f64ce5a7a86853dc012b",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:42+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e433111be1ece4e4.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e433111be1ece4e4-small.jpg"
+  },
+  {
    "id": "pic-988515020aaeba09",
    "kind": "photo",
    "title": "Server room",
