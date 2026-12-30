@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-b909113777d5df14",
+   "kind": "photo",
+   "title": "Scientist at a microscope",
+   "tags": [
+    "health",
+    "scientist",
+    "laboratory",
+    "microscope",
+    "research",
+    "science",
+    "gloves",
+    "safety glasses"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 697165,
+   "sha256": "b909113777d5df14373654ea040379461f8a911268e4511487e8c66a0f8e3694",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:59+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b909113777d5df14.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b909113777d5df14-small.jpg"
+  },
+  {
    "id": "pic-a1bfda3d2261fd72",
    "kind": "photo",
    "title": "Physiotherapist helping with an arm exercise",
