@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-5cd276286069886f",
+   "kind": "photo",
+   "title": "Human hand and robot hand with a pencil",
+   "tags": [
+    "technology",
+    "robot",
+    "hand",
+    "ai",
+    "artificial intelligence",
+    "pencil",
+    "together",
+    "future",
+    "yellow"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 813300,
+   "sha256": "5cd276286069886fbbc7bdd3a76566ef92ab080cd579288b5acd3c8a71475e2e",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:06+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-5cd276286069886f.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-5cd276286069886f-small.jpg"
+  },
+  {
    "id": "pic-66bdd03108228d94",
    "kind": "photo",
    "title": "Showing a small device in a workshop",
