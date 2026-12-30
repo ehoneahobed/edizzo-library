@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-e472fec9ad7f6c6b",
+   "kind": "photo",
+   "title": "Red earth road and wide sky",
+   "tags": [
+    "background",
+    "road",
+    "sky",
+    "red earth",
+    "africa",
+    "landscape",
+    "horizon",
+    "journey",
+    "morning"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 632167,
+   "sha256": "e472fec9ad7f6c6bd40ffd2c614ca19603edb63135b97033019120a410c420d6",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:31+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e472fec9ad7f6c6b.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e472fec9ad7f6c6b-small.jpg"
+  },
+  {
    "id": "pic-aa1287efb0da88ac",
    "kind": "photo",
    "title": "Office window at night",
