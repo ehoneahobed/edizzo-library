@@ -2,6 +2,29 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-678b2be5e13c9289",
+   "kind": "photo",
+   "title": "Handmade paper",
+   "tags": [
+    "background",
+    "paper",
+    "texture",
+    "grey",
+    "recycled",
+    "handmade",
+    "plain"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1500269,
+   "sha256": "678b2be5e13c9289c8c4be4ac80f5fa947be1f59813860520ae8dea7d1bcfb1d",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:21+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-678b2be5e13c9289.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-678b2be5e13c9289-small.jpg"
+  },
+  {
    "id": "pic-3b791487d50cb3ba",
    "kind": "photo",
    "title": "Terracotta wall",
