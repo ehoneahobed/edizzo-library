@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-48328182b3811a60",
+   "kind": "photo",
+   "title": "Clean whiteboard",
+   "tags": [
+    "background",
+    "whiteboard",
+    "meeting",
+    "office",
+    "plant",
+    "bright",
+    "white",
+    "plain"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 356644,
+   "sha256": "48328182b3811a60c5127927638f81c61665b1a02028e464e00eee1ee2e1f7bf",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:36+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-48328182b3811a60.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-48328182b3811a60-small.jpg"
+  },
+  {
    "id": "pic-e472fec9ad7f6c6b",
    "kind": "photo",
    "title": "Red earth road and wide sky",
