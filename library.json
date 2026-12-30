@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-28175306290c7f9c",
+   "kind": "photo",
+   "title": "Reading in a library",
+   "tags": [
+    "classroom",
+    "library",
+    "books",
+    "reading",
+    "study",
+    "student",
+    "learning",
+    "research",
+    "shelves",
+    "person",
+    "school"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 927169,
+   "sha256": "28175306290c7f9c14d66433bf9588276cb27fa7b8b57b92d019e8e38d07daab",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:21:59+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-28175306290c7f9c.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-28175306290c7f9c-small.jpg"
+  },
+  {
    "id": "pic-b533a0b9c9ba0e9d",
    "kind": "photo",
    "title": "Writing late at night",
