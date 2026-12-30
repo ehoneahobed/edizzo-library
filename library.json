@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-fd113e330a11e889",
+   "kind": "photo",
+   "title": "Community nurse visiting an older man",
+   "tags": [
+    "health",
+    "nurse",
+    "community",
+    "home visit",
+    "older",
+    "porch",
+    "africa",
+    "laughing",
+    "care"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 871889,
+   "sha256": "fd113e330a11e8899b7e849266b7869c1001a6f5c6a47c356169e758be6749f9",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:03+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fd113e330a11e889.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-fd113e330a11e889-small.jpg"
+  },
+  {
    "id": "pic-b909113777d5df14",
    "kind": "photo",
    "title": "Scientist at a microscope",
