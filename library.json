@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-8b0a4f82f91f2d17",
+   "kind": "photo",
+   "title": "Science experiment",
+   "tags": [
+    "classroom",
+    "science",
+    "laboratory",
+    "chemistry",
+    "students",
+    "goggles",
+    "beaker",
+    "experiment",
+    "orange"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 672704,
+   "sha256": "8b0a4f82f91f2d17f4c9421948f07391ffecb64bcea261cac50f041911cf8519",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:38+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-8b0a4f82f91f2d17.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-8b0a4f82f91f2d17-small.jpg"
+  },
+  {
    "id": "pic-46684b52f2af8296",
    "kind": "photo",
    "title": "Hands typing on a keyboard",
