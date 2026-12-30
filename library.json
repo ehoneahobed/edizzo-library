@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-d6318f1b28cb9e8e",
+   "kind": "photo",
+   "title": "Doctor on a laptop call",
+   "tags": [
+    "health",
+    "doctor",
+    "telehealth",
+    "video call",
+    "laptop",
+    "online",
+    "office",
+    "listening",
+    "stethoscope"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 500035,
+   "sha256": "d6318f1b28cb9e8efa3ee007eaaeaeddc39993c5ed990eb086bfad55a69e6a34",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:29+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d6318f1b28cb9e8e.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d6318f1b28cb9e8e-small.jpg"
+  },
+  {
    "id": "pic-dc386110de1f2872",
    "kind": "photo",
    "title": "Nurse studying on a laptop at home",
