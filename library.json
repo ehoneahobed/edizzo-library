@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-a4ecface772284d2",
+   "kind": "photo",
+   "title": "Teacher at the chalkboard",
+   "tags": [
+    "classroom",
+    "teacher",
+    "chalkboard",
+    "blackboard",
+    "chalk",
+    "school",
+    "lesson",
+    "teaching",
+    "adult"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1097794,
+   "sha256": "a4ecface772284d2d4c2de3401800a62797c5eb99a0f6dff763678d0964ce9de",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:51+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a4ecface772284d2.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a4ecface772284d2-small.jpg"
+  },
+  {
    "id": "pic-25ee708acc47c307",
    "kind": "photo",
    "title": "Two students at a laptop",
