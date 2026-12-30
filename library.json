@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-8eeec205d5d0c31a",
+   "kind": "photo",
+   "title": "Leaf shadows on a white wall",
+   "tags": [
+    "background",
+    "shadow",
+    "leaves",
+    "palm",
+    "white",
+    "wall",
+    "sunlight",
+    "summer"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 711197,
+   "sha256": "8eeec205d5d0c31a0046e2540a410676ea89edc820ecdb2bce979d7e7e76243e",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:11+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-8eeec205d5d0c31a.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-8eeec205d5d0c31a-small.jpg"
+  },
+  {
    "id": "pic-50a3595db24c71c3",
    "kind": "photo",
    "title": "Teacher in a white shirt and tie",
