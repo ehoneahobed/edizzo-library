@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-dc386110de1f2872",
+   "kind": "photo",
+   "title": "Nurse studying on a laptop at home",
+   "tags": [
+    "health",
+    "nurse",
+    "laptop",
+    "learning",
+    "career change",
+    "evening",
+    "kitchen",
+    "studying",
+    "thinking"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 917288,
+   "sha256": "dc386110de1f287264d5c109e984b0d8cf531da4d7a2fd16c4c1593706de9650",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:24+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-dc386110de1f2872.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-dc386110de1f2872-small.jpg"
+  },
+  {
    "id": "pic-fa481138d7df9095",
    "kind": "photo",
    "title": "Leaving the hospital in the morning",
