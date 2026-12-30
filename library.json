@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-580e5a271c7b0f7e",
+   "kind": "photo",
+   "title": "Window light on a wall",
+   "tags": [
+    "background",
+    "window",
+    "light",
+    "shadow",
+    "wall",
+    "warm",
+    "morning",
+    "calm",
+    "home"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "size": 384164,
+   "sha256": "580e5a271c7b0f7e0980a5e6d04130122bbd548fb30080cf8a99b4d37917e000",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-580e5a271c7b0f7e.jpg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-580e5a271c7b0f7e-small.jpg"
+  },
+  {
    "id": "pic-5ddfa47e2cc3360b",
    "kind": "photo",
    "title": "Notebook page",
