@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-09e863410e88124f",
+   "kind": "photo",
+   "title": "Phone with a blank screen in a cafe",
+   "tags": [
+    "technology",
+    "phone",
+    "blank screen",
+    "hands",
+    "cafe",
+    "app",
+    "mockup",
+    "holding"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 836948,
+   "sha256": "09e863410e88124fe4fcb92eedae34a92b37eba43d03091d956849247a19f08b",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:55:48+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-09e863410e88124f.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-09e863410e88124f-small.jpg"
+  },
+  {
    "id": "pic-d1ede7798c9accd5",
    "kind": "photo",
    "title": "Green chalkboard",
