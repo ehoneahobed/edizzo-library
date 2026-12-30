@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-96b477ccf55a3c07",
+   "kind": "photo",
+   "title": "Leaves in the corners",
+   "tags": [
+    "background",
+    "leaves",
+    "plants",
+    "green",
+    "nature",
+    "corners",
+    "calm",
+    "wellbeing",
+    "frame"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "size": 405551,
+   "sha256": "96b477ccf55a3c0713302e287500d8fb71787d5ec96ce7f4cabc508e69f21421",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-96b477ccf55a3c07.jpg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-96b477ccf55a3c07-small.jpg"
+  },
+  {
    "id": "pic-ee30f006aa50e690",
    "kind": "photo",
    "title": "Dark dot grid",
