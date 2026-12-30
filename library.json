@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-3bf055ca75f459ab",
+   "kind": "photo",
+   "title": "Senior nurse talking with two colleagues",
+   "tags": [
+    "health",
+    "nurse",
+    "nurses",
+    "hospital",
+    "corridor",
+    "ward round",
+    "team",
+    "scrubs",
+    "leading",
+    "explaining"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 707333,
+   "sha256": "3bf055ca75f459abb722a60cdd4c01c53e2b0bdb9a39c927f4ece5dc92b3e2ab",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:58:09+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-3bf055ca75f459ab.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-3bf055ca75f459ab-small.jpg"
+  },
+  {
    "id": "pic-2067823e349f171e",
    "kind": "photo",
    "title": "Pharmacist handing over a paper bag",
