@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-7d0e57e4f38017ae",
+   "kind": "photo",
+   "title": "Study group in a library",
+   "tags": [
+    "classroom",
+    "students",
+    "library",
+    "university",
+    "group",
+    "discussion",
+    "books",
+    "study",
+    "friends"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1029850,
+   "sha256": "7d0e57e4f38017ae5b66d8b4ec1b9c9b67d91134b8769a50639d392418ad8ae8",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:18+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-7d0e57e4f38017ae.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-7d0e57e4f38017ae-small.jpg"
+  },
+  {
    "id": "pic-9a383b23142baf88",
    "kind": "photo",
    "title": "Online lesson at home",
