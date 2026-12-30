@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-7cc2669726e792b0",
+   "kind": "photo",
+   "title": "Graduation day",
+   "tags": [
+    "classroom",
+    "graduation",
+    "graduate",
+    "mother",
+    "family",
+    "university",
+    "celebration",
+    "proud",
+    "happy"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 954449,
+   "sha256": "7cc2669726e792b065056a426c3d842b76248f5cc2b7472c11d42cb727bec53c",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:05+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-7cc2669726e792b0.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-7cc2669726e792b0-small.jpg"
+  },
+  {
    "id": "pic-30ee6a530110ad67",
    "kind": "photo",
    "title": "Teachers planning together",
