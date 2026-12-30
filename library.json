@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-0ba5357e84d89d9a",
+   "kind": "photo",
+   "title": "Pharmacist checking boxes with a tablet",
+   "tags": [
+    "health",
+    "pharmacist",
+    "pharmacy",
+    "stock",
+    "shelves",
+    "medicine",
+    "boxes",
+    "tablet",
+    "checking"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 680300,
+   "sha256": "0ba5357e84d89d9a098c4c130af0dca86ce4d129c7e76b57dc1e3659d8de5057",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:59+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-0ba5357e84d89d9a.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-0ba5357e84d89d9a-small.jpg"
+  },
+  {
    "id": "pic-84cc8b4bc2846bb7",
    "kind": "photo",
    "title": "Nurse smiling at the camera",
