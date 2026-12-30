@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-0d19ad82f0a0377b",
+   "kind": "photo",
+   "title": "Adults learning computers",
+   "tags": [
+    "classroom",
+    "adults",
+    "computers",
+    "evening class",
+    "older",
+    "helping",
+    "learning",
+    "lifelong"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 824091,
+   "sha256": "0d19ad82f0a0377b34906118140ae63b1c78c46756174c72b1f6a399d1fee08b",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:30:50+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-0d19ad82f0a0377b.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-0d19ad82f0a0377b-small.jpg"
+  },
+  {
    "id": "pic-9253ebe75fe1d0b4",
    "kind": "photo",
    "title": "Student looking out of the window",
