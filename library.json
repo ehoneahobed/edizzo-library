@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4b83c87a326bb11d",
+   "kind": "photo",
+   "title": "Indigo cloth",
+   "tags": [
+    "background",
+    "cloth",
+    "fabric",
+    "cotton",
+    "indigo",
+    "blue",
+    "texture",
+    "dark"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1696674,
+   "sha256": "4b83c87a326bb11d2ff564352ad12f1756a5322c74dbb6ddc28a4d60d3451a13",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4b83c87a326bb11d.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4b83c87a326bb11d-small.jpg"
+  },
+  {
    "id": "pic-d194f27fb6bb4b62",
    "kind": "photo",
    "title": "Pale green curtain",
