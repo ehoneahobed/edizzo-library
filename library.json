@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-b488b95e1cdd3c4c",
+   "kind": "photo",
+   "title": "Three students laughing at a laptop",
+   "tags": [
+    "classroom",
+    "students",
+    "laptop",
+    "laughing",
+    "friends",
+    "teamwork",
+    "uniform",
+    "computer",
+    "school"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 667830,
+   "sha256": "b488b95e1cdd3c4cc7f69969544c9bfd7919923c63a0cac1aded2a886a03467e",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:32:00+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b488b95e1cdd3c4c.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-b488b95e1cdd3c4c-small.jpg"
+  },
+  {
    "id": "pic-d0f15400a5f21396",
    "kind": "photo",
    "title": "Raised hands in class",
