@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4c87ee7868925791",
+   "kind": "photo",
+   "title": "Clinic corridor wall",
+   "tags": [
+    "background",
+    "hospital",
+    "clinic",
+    "corridor",
+    "medical",
+    "wall",
+    "plain",
+    "clean",
+    "calm",
+    "light"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 955725,
+   "sha256": "4c87ee7868925791b9373480dea3dd3b8daf7ff0b9826490d3818cd0801a3adc",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:29+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4c87ee7868925791.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4c87ee7868925791-small.jpg"
+  },
+  {
    "id": "pic-6f32fc4e2a79acc8",
    "kind": "photo",
    "title": "Desk in the morning sun",
