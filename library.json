@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-c4fbc3bf1636609b",
+   "kind": "photo",
+   "title": "Linen cloth",
+   "tags": [
+    "background",
+    "linen",
+    "cloth",
+    "fabric",
+    "texture",
+    "cream",
+    "natural",
+    "plain",
+    "calm"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 1541740,
+   "sha256": "c4fbc3bf1636609b088251753057453d0695dc4945ebfd6813ffec3e76f8c8f4",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:20+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-c4fbc3bf1636609b.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-c4fbc3bf1636609b-small.jpg"
+  },
+  {
    "id": "pic-e02f3927383fa619",
    "kind": "photo",
    "title": "Bare concrete room",
