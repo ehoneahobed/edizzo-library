@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-5ddfa47e2cc3360b",
+   "kind": "photo",
+   "title": "Notebook page",
+   "tags": [
+    "background",
+    "notebook",
+    "paper",
+    "lined",
+    "notes",
+    "school",
+    "study",
+    "write",
+    "lesson"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "size": 459025,
+   "sha256": "5ddfa47e2cc3360ba7e481349f3215d479a3021ad3058165c6daf36eff714cc4",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-5ddfa47e2cc3360b.jpg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-5ddfa47e2cc3360b-small.jpg"
+  },
+  {
    "id": "pic-124132e9af205e25",
    "kind": "photo",
    "title": "Chalkboard",
