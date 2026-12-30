@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-82eefb06b162560f",
+   "kind": "photo",
+   "title": "Doctor listening to a boy's chest",
+   "tags": [
+    "health",
+    "doctor",
+    "child",
+    "boy",
+    "stethoscope",
+    "check-up",
+    "clinic",
+    "laughing",
+    "kind"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 669440,
+   "sha256": "82eefb06b162560fa708c08282086fd768b9e1e37bb36bd929f38c8417ec5b91",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:43+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-82eefb06b162560f.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-82eefb06b162560f-small.jpg"
+  },
+  {
    "id": "pic-e1f7a1d107de7fa1",
    "kind": "photo",
    "title": "Taking a pulse at the wrist",
