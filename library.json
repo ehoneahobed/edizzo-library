@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-bcfbf0a0b3edbf7c",
+   "kind": "clip",
+   "title": "Moving grid",
+   "tags": [
+    "background",
+    "loop",
+    "moving",
+    "grid",
+    "neon",
+    "tech",
+    "retro",
+    "purple",
+    "future",
+    "ai"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "duration": 8.0,
+   "size": 2799865,
+   "sha256": "bcfbf0a0b3edbf7c72c7a987690fb6e81b23db85dcf7a0d7c870c5e8fbb7f702",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:48+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-bcfbf0a0b3edbf7c.mp4",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-bcfbf0a0b3edbf7c-small.jpg"
+  },
+  {
    "id": "pic-80d8b442c3e34397",
    "kind": "photo",
    "title": "Hand drawn arrow",
