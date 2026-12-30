@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-cea1f2ea9c17759e",
+   "kind": "photo",
+   "title": "Doctor listening to a worried woman",
+   "tags": [
+    "health",
+    "doctor",
+    "patient",
+    "worried",
+    "listening",
+    "conversation",
+    "support",
+    "mental health",
+    "care"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 828124,
+   "sha256": "cea1f2ea9c17759e0d6f2278d8c1c59499e25f0562595dc4a400cf00c87fffbd",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:34+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-cea1f2ea9c17759e.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-cea1f2ea9c17759e-small.jpg"
+  },
+  {
    "id": "pic-8455807361964ecc",
    "kind": "photo",
    "title": "Engineer in a server room",
