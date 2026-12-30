@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-d8467b5c478e0271",
+   "kind": "photo",
+   "title": "Grandmother and child in a waiting room",
+   "tags": [
+    "health",
+    "waiting room",
+    "clinic",
+    "grandmother",
+    "child",
+    "reading",
+    "book",
+    "patients"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 873842,
+   "sha256": "d8467b5c478e02710d263b5644f9b70cce077b53b169c4551cc50cb56c21f6aa",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:56:44+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d8467b5c478e0271.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-d8467b5c478e0271-small.jpg"
+  },
+  {
    "id": "pic-6917bc990bfd23f1",
    "kind": "photo",
    "title": "Writing on a clipboard",
