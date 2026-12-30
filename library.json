@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-ebd64ccef84268fb",
+   "kind": "clip",
+   "title": "Floating lights",
+   "tags": [
+    "background",
+    "loop",
+    "moving",
+    "lights",
+    "bokeh",
+    "warm",
+    "night",
+    "cosy",
+    "celebration"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "duration": 8.0,
+   "size": 3691916,
+   "sha256": "ebd64ccef84268fbfdbef2cecb9effebaec9ebebe3f881ad9d31111daefdc1d0",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:48+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ebd64ccef84268fb.mp4",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-ebd64ccef84268fb-small.jpg"
+  },
+  {
    "id": "pic-bcfbf0a0b3edbf7c",
    "kind": "clip",
    "title": "Moving grid",
