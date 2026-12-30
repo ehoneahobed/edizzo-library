@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4daf290946e00529",
+   "kind": "photo",
+   "title": "Student with headphones reaching out",
+   "tags": [
+    "technology",
+    "student",
+    "headphones",
+    "listening",
+    "reaching",
+    "classroom",
+    "teenager",
+    "smiling",
+    "school",
+    "digital learning"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 699934,
+   "sha256": "4daf290946e005290f692bbc77d19c3e00d4f3568c99e60416f002c9794088bb",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T20:05:23+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4daf290946e00529.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4daf290946e00529-small.jpg"
+  },
+  {
    "id": "pic-c4eac88d31c92039",
    "kind": "photo",
    "title": "Farmer flying a drone over a field",
