@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-a382e1fe953dc366",
+   "kind": "clip",
+   "title": "Drifting shapes",
+   "tags": [
+    "background",
+    "loop",
+    "moving",
+    "shapes",
+    "warm",
+    "playful",
+    "pastel",
+    "friendly"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "duration": 8.0,
+   "size": 2187654,
+   "sha256": "a382e1fe953dc36611840f8261baae0cd9a9ec485ab6c39d9094831991d5caf5",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:49+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a382e1fe953dc366.mp4",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-a382e1fe953dc366-small.jpg"
+  },
+  {
    "id": "pic-fe7eeec880ec9887",
    "kind": "clip",
    "title": "Slow blue waves",
