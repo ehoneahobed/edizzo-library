@@ -2,6 +2,29 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-4d6fcc3b875bc7db",
+   "kind": "photo",
+   "title": "Sticky note",
+   "tags": [
+    "sticky",
+    "note",
+    "paper",
+    "reminder",
+    "yellow",
+    "idea",
+    "to-do",
+    "see-through"
+   ],
+   "w": 900,
+   "h": 900,
+   "size": 30301,
+   "sha256": "4d6fcc3b875bc7dbd2e3919130a514786473f49f373a8e526dff9e2ce215292e",
+   "licence": "Free to use in any video",
+   "added": "2026-12-30T14:28:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4d6fcc3b875bc7db.png",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-4d6fcc3b875bc7db-small.jpg"
+  },
+  {
    "id": "pic-33105ee57c2bf2f9",
    "kind": "photo",
    "title": "Browser window",
