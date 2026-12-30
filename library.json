@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-e6d967acb3b80fce",
+   "kind": "photo",
+   "title": "Teacher recording a lesson",
+   "tags": [
+    "classroom",
+    "teacher",
+    "man",
+    "phone",
+    "tripod",
+    "video",
+    "recording",
+    "online",
+    "content creator"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 665476,
+   "sha256": "e6d967acb3b80fce53cce5b94401520e2b7960d559814d17724c6792fb7c791f",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:09+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e6d967acb3b80fce.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-e6d967acb3b80fce-small.jpg"
+  },
+  {
    "id": "pic-7cc2669726e792b0",
    "kind": "photo",
    "title": "Graduation day",
