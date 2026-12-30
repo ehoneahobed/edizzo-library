@@ -2,6 +2,32 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-34c2f74ab0d0ebd0",
+   "kind": "photo",
+   "title": "Tired nurse resting on a bench",
+   "tags": [
+    "health",
+    "nurse",
+    "tired",
+    "night shift",
+    "burnout",
+    "break",
+    "coffee",
+    "hospital",
+    "corridor",
+    "rest"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 985186,
+   "sha256": "34c2f74ab0d0ebd09547d018ddd49c7ebcccbf79a769db944b65697ec74190fb",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:57:47+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-34c2f74ab0d0ebd0.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-34c2f74ab0d0ebd0-small.jpg"
+  },
+  {
    "id": "pic-82eefb06b162560f",
    "kind": "photo",
    "title": "Doctor listening to a boy's chest",
