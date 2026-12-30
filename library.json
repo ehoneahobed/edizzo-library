@@ -2,6 +2,31 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-063292dc991e6228",
+   "kind": "photo",
+   "title": "Library shelves, out of focus",
+   "tags": [
+    "background",
+    "library",
+    "books",
+    "shelves",
+    "blurred",
+    "study",
+    "reading",
+    "school",
+    "warm"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 866915,
+   "sha256": "063292dc991e62286e01e0dd54e6bd26458e05097f3af84383650c98496e21f0",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:42:33+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-063292dc991e6228.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-063292dc991e6228-small.jpg"
+  },
+  {
    "id": "pic-4c87ee7868925791",
    "kind": "photo",
    "title": "Clinic corridor wall",
