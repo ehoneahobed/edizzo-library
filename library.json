@@ -2,6 +2,33 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-860144ef640e4af0",
+   "kind": "photo",
+   "title": "Teacher at a smart board",
+   "tags": [
+    "classroom",
+    "teacher",
+    "smart board",
+    "screen",
+    "whiteboard",
+    "explaining",
+    "lesson",
+    "school",
+    "teaching",
+    "africa",
+    "woman"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 856118,
+   "sha256": "860144ef640e4af0d82340328a68676a4459331bb411ac62f8e65a95c19b0cf4",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T18:53:37+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-860144ef640e4af0.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-860144ef640e4af0-small.jpg"
+  },
+  {
    "id": "pic-e14f003ba99da97a",
    "kind": "photo",
    "title": "Presenting charts on a big screen",
