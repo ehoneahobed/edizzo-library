@@ -2,6 +2,30 @@
  "version": 1,
  "items": [
   {
+   "id": "pic-595b92d9195a2aa8",
+   "kind": "photo",
+   "title": "Girl reading aloud in class",
+   "tags": [
+    "classroom",
+    "girl",
+    "reading",
+    "book",
+    "child",
+    "primary school",
+    "uniform",
+    "africa"
+   ],
+   "w": 2720,
+   "h": 1530,
+   "size": 850112,
+   "sha256": "595b92d9195a2aa891c2a38812a583d5f50cc543234d4581645e4d2aea0db51f",
+   "licence": "Free to use in any video",
+   "made_with": "Gemini",
+   "added": "2026-12-30T19:31:23+00:00",
+   "file": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-595b92d9195a2aa8.jpeg",
+   "thumb": "https://github.com/ehoneahobed/edizzo-library/releases/download/files-1/pic-595b92d9195a2aa8-small.jpg"
+  },
+  {
    "id": "pic-7d0e57e4f38017ae",
    "kind": "photo",
    "title": "Study group in a library",
